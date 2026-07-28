@@ -1,0 +1,6 @@
+Item,Quantity,Threshold,Status
+Rice,10,20,Needs Reorder
+Sugar,35,20,Stock OK
+Oil,5,10,Needs Reorder
+Soap,25,15,Stock OK
+Milk,8,15,Needs Reorder
